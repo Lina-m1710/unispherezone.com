@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="unispherezone’da seçkin otomobillerle güvenli ve konforlu bir deneyim yaşayın. Modern araç seçenekleri, profesyonel yönlendirme ve şeffaf süreçlerle hayalinizdeki araca ulaşmak artık çok daha kolay.">
+    <title>unispherezone | Güvenilir ve Modern Araçlarla Premium Sürüş Deneyimi</title>
+    <link rel="icon" type="image/png" href="images/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="images/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="images/favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png" />
+    <link rel="manifest" href="images/favicon/site.webmanifest" />
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <div class="layout">
+        <header class="header">
+            <div class="header__inner">
+
+                <a href="/" class="header__logo" aria-label="unispherezone ana sayfa">
+                    <div class="header__logo-mark">UZ</div>
+                    <div class="header__logo-text">
+                        <span class="header__logo-name">unispherezone</span>
+                        <span class="header__logo-tagline">Premium Oto Deneyimi</span>
+                    </div>
+                </a>
+
+
+                <nav class="header__nav" aria-label="Ana menü">
+                    <ul class="header__nav-list">
+                        <li><a class="header__nav-link" href="/">Anasayfa</a></li>
+                        <li><a class="header__nav-link" href="cars.html">Araçlar</a></li>
+                        <li><a class="header__nav-link" href="offers.html">Kampanyalar</a></li>
+                        <li><a class="header__nav-link" href="services.html">Hizmetler</a></li>
+                        <li><a class="header__nav-link" href="about.html">Hakkımızda</a></li>
+                        <li><a class="header__nav-link" href="contact.html">İletişim</a></li>
+                    </ul>
+                </nav>
+
+
+                <div class="header__cta-group">
+                    <div class="header__phone">
+                        <span class="header__phone-label">7/24 Destek</span>
+                        <span class="header__phone-number">+90 (555) 737 30 45</span>
+                    </div>
+                    <button class="header__btn" type="button" data-open-modal>
+                        Test Sürüşü Rezervasyonu
+                    </button>
+                </div>
+
+
+                <button class="header__burger" type="button" aria-label="Mobil menüyü aç / kapat" aria-expanded="false">
+                    <span class="header__burger-line"></span>
+                    <span class="header__burger-line"></span>
+                    <span class="header__burger-line"></span>
+                </button>
+            </div>
+
+
+            <div class="header__nav-mobile" aria-hidden="true">
+                <div class="header__nav-mobile-overlay"></div>
+                <div class="header__nav-mobile-panel">
+                    <ul class="header__nav-mobile-list">
+                        <li>
+                            <a href="/" class="header__nav-mobile-link" data-mobile-link>
+                                <span>01</span>
+                                <strong>Anasayfa</strong>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="cars.html" class="header__nav-mobile-link" data-mobile-link>
+                                <span>02</span>
+                                <strong>Araç Filomuz</strong>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="offers.html" class="header__nav-mobile-link" data-mobile-link>
+                                <span>03</span>
+                                <strong>Kampanyalar</strong>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="services.html" class="header__nav-mobile-link" data-mobile-link>
+                                <span>04</span>
+                                <strong>Satış &amp; Sonrası</strong>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="about.html" class="header__nav-mobile-link" data-mobile-link>
+                                <span>05</span>
+                                <strong>Hakkımızda</strong>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="contact.html" class="header__nav-mobile-link" data-mobile-link>
+                                <span>06</span>
+                                <strong>İletişim</strong>
+                            </a>
+                        </li>
+                    </ul>
+
+                    <div class="header__nav-mobile-footer">
+                        <div class="header__nav-mobile-phone">
+                            <span>Bize Ulaşın</span>
+                            <span>+90 (555) 737 30 45</span>
+                        </div>
+                        <button class="header__btn" type="button" data-open-modal>
+                            Hemen Teklif Al
+                        </button>
+                        <p class="header__nav-mobile-note">
+                            unispherezone ile hayalinizdeki araca daha hızlı ve şeffaf adımlarla ulaşın.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+            <div class="modal__overlay" data-modal-close></div>
+            <div class="modal__dialog">
+                <div class="modal__header">
+                    <div>
+                        <h2 class="modal__title">Test sürüşü veya teklif isteği</h2>
+                        <p class="modal__subtitle">
+                            Bilgilerinizi bırakın, danışmanlarımız en kısa sürede sizinle iletişime geçsin.
+                        </p>
+                    </div>
+                    <button class="modal__close" type="button" data-modal-close aria-label="Pencereyi kapat">
+                        &times;
+                    </button>
+                </div>
+
+                <form class="modal__form" id="requestForm">
+                    <div class="modal__field">
+                        <label class="modal__label" for="name">Adınız Soyadınız</label>
+                        <input class="modal__input" id="name" name="name" type="text" placeholder="Örnek: Ahmet Yılmaz"
+                            required>
+                    </div>
+
+                    <div class="modal__field">
+                        <label class="modal__label" for="phone">Telefon numaranız</label>
+                        <input class="modal__input" id="phone" name="phone" type="tel" placeholder="+90" required>
+                    </div>
+
+                    <div class="modal__field">
+                        <label class="modal__label" for="car">İlgilendiğiniz araç / model</label>
+                        <input class="modal__input" id="car" name="car" type="text"
+                            placeholder="Örnek: SUV, elektrikli, marka / model">
+                    </div>
+
+                    <div class="modal__field">
+                        <label class="modal__label" for="message">Notunuz (isteğe bağlı)</label>
+                        <textarea class="modal__textarea" id="message" name="message"
+                            placeholder="Tercih ettiğiniz saat, bütçe aralığı vb."></textarea>
+                    </div>
+
+                    <div class="modal__footer">
+                        <button class="modal__submit" type="submit">
+                            Talep Gönder
+                        </button>
+                        <p class="modal__note">
+                            Formu göndererek sizinle telefon veya mesaj yoluyla iletişime geçmemizi kabul etmiş
+                            olursunuz.
+                        </p>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <main class="main" role="main">
+            <section class="banner banner--cars">
+                <div class="banner__inner">
+                    <div class="banner__breadcrumb">
+                        <a href="/">Anasayfa</a>
+                        <span>/</span>
+                        <span>Araçlar</span>
+                    </div>
+
+                    <div class="banner__content">
+                        <h1 class="banner__title">Araç Filomuz</h1>
+                        <p class="banner__subtitle">
+                            Sıfır ve ikinci el seçilmiş araçlarımızı inceleyin. Elektrikli, hibrit ve
+                            benzinli seçenekler arasından ihtiyacınıza en uygun modeli bulun.
+                        </p>
+                    </div>
+
+                    <div class="banner__meta">
+                        <div class="banner__pill">
+                            <span class="banner__pill-dot"></span>
+                            <span>Hemen teslim araçlar</span>
+                        </div>
+                        <div class="banner__pill">
+                            <span class="banner__pill-dot banner__pill-dot--alt"></span>
+                            <span>Esnek kredi &amp; takas imkânı</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="cars" id="cars">
+                <div class="cars__inner">
+                    <div class="cars__head">
+                        <h2 class="cars__title">Mevcut Araçlarımız</h2>
+                        <p class="cars__subtitle">Seçilmiş elektrikli, hibrit ve benzinli modeller.</p>
+                    </div>
+
+                    <div class="cars__grid">
+
+
+                        <div class="car-card">
+                            <div class="car-card__image-wrapper">
+                                <img src="images/car-1.webp" alt="Elektrikli SUV" class="car-card__image">
+                            </div>
+                            <div class="car-card__body">
+                                <h3 class="car-card__name">2025 Elektrikli Premium SUV</h3>
+                                <div class="car-card__specs">520 km menzil · 4.9 sn 0-100</div>
+                                <div class="car-card__price">₺1.250.000</div>
+                                <button class="car-card__btn" type="button" data-open-modal>
+                                    Detayları Gör
+                                </button>
+                            </div>
+                        </div>
+
+
+                        <div class="car-card">
+                            <div class="car-card__image-wrapper">
+                                <img src="images/car-2.webp" alt="Sedan model" class="car-card__image">
+                            </div>
+                            <div class="car-card__body">
+                                <h3 class="car-card__name">2024 Sport Sedan</h3>
+                                <div class="car-card__specs">200 hp · Otomatik · Benzinli</div>
+                                <div class="car-card__price">₺950.000</div>
+                                <button class="car-card__btn" type="button" data-open-modal>
+                                    Detayları Gör
+                                </button>
+                            </div>
+                        </div>
+
+
+                        <div class="car-card">
+                            <div class="car-card__image-wrapper">
+                                <img src="images/car-3.webp" alt="SUV hibrit" class="car-card__image">
+                            </div>
+                            <div class="car-card__body">
+                                <h3 class="car-card__name">2025 Hibrit SUV</h3>
+                                <div class="car-card__specs">4x4 · 180 hp · Hibrit</div>
+                                <div class="car-card__price">₺1.050.000</div>
+                                <button class="car-card__btn" type="button" data-open-modal>
+                                    Detayları Gör
+                                </button>
+                            </div>
+                        </div>
+
+     
+                        <div class="car-card">
+                            <div class="car-card__image-wrapper">
+                                <img src="images/car-4.webp" alt="Elektrikli Sedan" class="car-card__image">
+                            </div>
+                            <div class="car-card__body">
+                                <h3 class="car-card__name">2025 Elektrikli Sedan</h3>
+                                <div class="car-card__specs">610 km menzil · Çift motor</div>
+                                <div class="car-card__price">₺1.350.000</div>
+                                <button class="car-card__btn" type="button" data-open-modal>
+                                    Detayları Gör
+                                </button>
+                            </div>
+                        </div>
+
+
+                        <div class="car-card">
+                            <div class="car-card__image-wrapper">
+                                <img src="images/car-5.webp" alt="Crossover model" class="car-card__image">
+                            </div>
+                            <div class="car-card__body">
+                                <h3 class="car-card__name">2024 Kompakt Crossover</h3>
+                                <div class="car-card__specs">140 hp · Ekonomik · Otomatik</div>
+                                <div class="car-card__price">₺720.000</div>
+                                <button class="car-card__btn" type="button" data-open-modal>
+                                    Detayları Gör
+                                </button>
+                            </div>
+                        </div>
+
+          
+                        <div class="car-card">
+                            <div class="car-card__image-wrapper">
+                                <img src="images/car-6.webp" alt="Hibrit sedan" class="car-card__image">
+                            </div>
+                            <div class="car-card__body">
+                                <h3 class="car-card__name">2025 Hibrit Premium Sedan</h3>
+                                <div class="car-card__specs">Hibrit · 5.2 lt/100km</div>
+                                <div class="car-card__price">₺1.180.000</div>
+                                <button class="car-card__btn" type="button" data-open-modal>
+                                    Detayları Gör
+                                </button>
+                            </div>
+                        </div>
+
+             
+                        <div class="car-card">
+                            <div class="car-card__image-wrapper">
+                                <img src="images/car-7.webp" alt="Elektrikli Hatchback" class="car-card__image">
+                            </div>
+                            <div class="car-card__body">
+                                <h3 class="car-card__name">2024 Elektrikli Hatchback</h3>
+                                <div class="car-card__specs">350 km menzil · Şehir içi</div>
+                                <div class="car-card__price">₺620.000</div>
+                                <button class="car-card__btn" type="button" data-open-modal>
+                                    Detayları Gör
+                                </button>
+                            </div>
+                        </div>
+
+                 
+                        <div class="car-card">
+                            <div class="car-card__image-wrapper">
+                                <img src="images/car-8.webp" alt="4x4 SUV" class="car-card__image">
+                            </div>
+                            <div class="car-card__body">
+                                <h3 class="car-card__name">2025 4x4 Offroad SUV</h3>
+                                <div class="car-card__specs">4x4 · 240 hp · Macera</div>
+                                <div class="car-card__price">₺1.450.000</div>
+                                <button class="car-card__btn" type="button" data-open-modal>
+                                    Detayları Gör
+                                </button>
+                            </div>
+                        </div>
+
+              
+                        <div class="car-card">
+                            <div class="car-card__image-wrapper">
+                                <img src="images/car-9.webp" alt="Sport Coupe" class="car-card__image">
+                            </div>
+                            <div class="car-card__body">
+                                <h3 class="car-card__name">2024 Sport Coupe</h3>
+                                <div class="car-card__specs">0-100: 4.5 sn · 280 hp</div>
+                                <div class="car-card__price">₺1.600.000</div>
+                                <button class="car-card__btn" type="button" data-open-modal>
+                                    Detayları Gör
+                                </button>
+                            </div>
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+            </section>
+
+        </main>
+        <footer class="footer">
+            <div class="footer__inner">
+
+
+                <div class="footer__col footer__col--brand">
+                    <a href="/" class="footer__logo">
+                        <div class="footer__logo-mark">UZ</div>
+                        <div class="footer__logo-text">
+                            <span class="footer__logo-name">unispherezone</span>
+                            <span class="footer__logo-tagline">Premium Oto Deneyimi</span>
+                        </div>
+                    </a>
+                    <p class="footer__desc">
+                        Seçilmiş araçlar, şeffaf fiyatlandırma ve size özel otomobil deneyimi.
+                        Test sürüşü ve teklif talepleriniz için her zaman buradayız.
+                    </p>
+                </div>
+
+
+                <div class="footer__col">
+                    <h4 class="footer__col-title">Menü</h4>
+                    <ul class="footer__nav">
+                        <li><a href="/">Anasayfa</a></li>
+                        <li><a href="cars.html">Araçlar</a></li>
+                        <li><a href="/#features">Avantajlar</a></li>
+                        <li><a href="/#howto">Nasıl Çalışır?</a></li>
+                        <li><a href="about.html">Hakkımızda</a></li>
+                        <li><a href="contact.html">İletişim</a></li>
+                    </ul>
+                </div>
+
+
+                <div class="footer__col">
+                    <h4 class="footer__col-title">İletişim</h4>
+                    <ul class="footer__contacts">
+                        <li>
+                            <span>Adres</span>
+                            <p>İstanbul, Maslak Mah. Modern Plaza No:14</p>
+                        </li>
+                        <li>
+                            <span>Telefon</span>
+                            <p><a href="tel:+905557373045">+90 (555) 737 30 45</a></p>
+                        </li>
+                        <li>
+                            <span>E-posta</span>
+                            <p><a href="mailto:info@unispherezone.com">info@unispherezone.com</a></p>
+                        </li>
+                    </ul>
+                </div>
+
+
+                <div class="footer__col">
+                    <h4 class="footer__col-title">Bizi Takip Edin</h4>
+                    <div class="footer__socials">
+                        <a href="https://www.instagram.com/" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor"
+                                    stroke-width="1.6" />
+                                <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6" />
+                                <circle cx="17" cy="7" r="1" fill="currentColor" />
+                            </svg>
+                        </a>
+                        <a href="https://www.facebook.com/" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path d="M14 8h2V4h-2a4 4 0 00-4 4v2H8v4h2v6h4v-6h2.2L17 10h-3V8a1 1 0 011-1z"
+                                    stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                        <a href="https://www.youtube.com/" aria-label="YouTube">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <rect x="3" y="7" width="18" height="10" rx="3" stroke="currentColor"
+                                    stroke-width="1.6" />
+                                <path d="M11 10v4l4-2-4-2z" fill="currentColor" />
+                            </svg>
+                        </a>
+                    </div>
+
+                    <button class="footer__btn" type="button" data-open-modal>
+                        Teklif Al
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="footer__bottom">
+                <div class="footer__bottom-inner">
+                    <span class="footer__copy">
+                        © <span id="footerYear"></span> unispherezone. Tüm hakları saklıdır.
+                    </span>
+                    <div class="footer__bottom-links">
+                        <a href="privacy.html">Gizlilik Politikası</a>
+                        <a href="cookies.html">Çerez Politikası</a>
+                        <a href="terms.html">Kullanım Şartları</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+
+
+
+
+    </div>
+    </div>
+
+
+
+
+
+    <script src="js/index.js"></script>
+</body>
+
+</html>

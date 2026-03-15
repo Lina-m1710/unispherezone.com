@@ -1,0 +1,1033 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="unispherezone’da özenle seçilmiş modern araç modellerini keşfedin. Güvenilir, şık ve yüksek performanslı otomobiller ile sürüş deneyiminizi bir üst seviyeye taşıyın. Sizin için en uygun aracı kolayca bulun."
+    />
+    <title>
+      unispherezone | Modern ve Güvenilir Araç Modelleri Koleksiyonu
+    </title>
+    <link
+      rel="icon"
+      type="image/png"
+      href="images/favicon/favicon-96x96.png"
+      sizes="96x96"
+    />
+    <link rel="icon" type="image/svg+xml" href="images/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="images/favicon/favicon.ico" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="images/favicon/apple-touch-icon.png"
+    />
+    <link rel="manifest" href="images/favicon/site.webmanifest" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <body>
+    <div class="layout">
+      <header class="header">
+        <div class="header__inner">
+          <a href="/" class="header__logo" aria-label="unispherezone ana sayfa">
+            <div class="header__logo-mark">UZ</div>
+            <div class="header__logo-text">
+              <span class="header__logo-name">unispherezone</span>
+              <span class="header__logo-tagline">Premium Oto Deneyimi</span>
+            </div>
+          </a>
+
+          <nav class="header__nav" aria-label="Ana menü">
+            <ul class="header__nav-list">
+              <li><a class="header__nav-link" href="/">Anasayfa</a></li>
+              <li><a class="header__nav-link" href="cars.html">Araçlar</a></li>
+              <li>
+                <a class="header__nav-link" href="offers.html">Kampanyalar</a>
+              </li>
+              <li>
+                <a class="header__nav-link" href="services.html">Hizmetler</a>
+              </li>
+              <li>
+                <a class="header__nav-link" href="about.html">Hakkımızda</a>
+              </li>
+              <li>
+                <a class="header__nav-link" href="contact.html">İletişim</a>
+              </li>
+            </ul>
+          </nav>
+
+          <div class="header__cta-group">
+            <div class="header__phone">
+              <span class="header__phone-label">7/24 Destek</span>
+              <span class="header__phone-number">+90 (555) 737 30 45</span>
+            </div>
+            <button class="header__btn" type="button" data-open-modal>
+              Test Sürüşü Rezervasyonu
+            </button>
+          </div>
+
+          <button
+            class="header__burger"
+            type="button"
+            aria-label="Mobil menüyü aç / kapat"
+            aria-expanded="false"
+          >
+            <span class="header__burger-line"></span>
+            <span class="header__burger-line"></span>
+            <span class="header__burger-line"></span>
+          </button>
+        </div>
+
+        <div class="header__nav-mobile" aria-hidden="true">
+          <div class="header__nav-mobile-overlay"></div>
+          <div class="header__nav-mobile-panel">
+            <ul class="header__nav-mobile-list">
+              <li>
+                <a href="/" class="header__nav-mobile-link" data-mobile-link>
+                  <span>01</span>
+                  <strong>Anasayfa</strong>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="cars.html"
+                  class="header__nav-mobile-link"
+                  data-mobile-link
+                >
+                  <span>02</span>
+                  <strong>Araç Filomuz</strong>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="offers.html"
+                  class="header__nav-mobile-link"
+                  data-mobile-link
+                >
+                  <span>03</span>
+                  <strong>Kampanyalar</strong>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="services.html"
+                  class="header__nav-mobile-link"
+                  data-mobile-link
+                >
+                  <span>04</span>
+                  <strong>Satış &amp; Sonrası</strong>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="about.html"
+                  class="header__nav-mobile-link"
+                  data-mobile-link
+                >
+                  <span>05</span>
+                  <strong>Hakkımızda</strong>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="contact.html"
+                  class="header__nav-mobile-link"
+                  data-mobile-link
+                >
+                  <span>06</span>
+                  <strong>İletişim</strong>
+                </a>
+              </li>
+            </ul>
+
+            <div class="header__nav-mobile-footer">
+              <div class="header__nav-mobile-phone">
+                <span>Bize Ulaşın</span>
+                <span>+90 (555) 737 30 45</span>
+              </div>
+              <button class="header__btn" type="button" data-open-modal>
+                Hemen Teklif Al
+              </button>
+              <p class="header__nav-mobile-note">
+                unispherezone ile hayalinizdeki araca daha hızlı ve şeffaf
+                adımlarla ulaşın.
+              </p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="modal__overlay" data-modal-close></div>
+        <div class="modal__dialog">
+          <div class="modal__header">
+            <div>
+              <h2 class="modal__title">Test sürüşü veya teklif isteği</h2>
+              <p class="modal__subtitle">
+                Bilgilerinizi bırakın, danışmanlarımız en kısa sürede sizinle
+                iletişime geçsin.
+              </p>
+            </div>
+            <button
+              class="modal__close"
+              type="button"
+              data-modal-close
+              aria-label="Pencereyi kapat"
+            >
+              &times;
+            </button>
+          </div>
+
+          <form class="modal__form" id="requestForm">
+            <div class="modal__field">
+              <label class="modal__label" for="name">Adınız Soyadınız</label>
+              <input
+                class="modal__input"
+                id="name"
+                name="name"
+                type="text"
+                placeholder="Örnek: Ahmet Yılmaz"
+                required
+              />
+            </div>
+
+            <div class="modal__field">
+              <label class="modal__label" for="phone">Telefon numaranız</label>
+              <input
+                class="modal__input"
+                id="phone"
+                name="phone"
+                type="tel"
+                placeholder="+90"
+                required
+              />
+            </div>
+
+            <div class="modal__field">
+              <label class="modal__label" for="car"
+                >İlgilendiğiniz araç / model</label
+              >
+              <input
+                class="modal__input"
+                id="car"
+                name="car"
+                type="text"
+                placeholder="Örnek: SUV, elektrikli, marka / model"
+              />
+            </div>
+
+            <div class="modal__field">
+              <label class="modal__label" for="message"
+                >Notunuz (isteğe bağlı)</label
+              >
+              <textarea
+                class="modal__textarea"
+                id="message"
+                name="message"
+                placeholder="Tercih ettiğiniz saat, bütçe aralığı vb."
+              ></textarea>
+            </div>
+
+            <div class="modal__footer">
+              <button class="modal__submit" type="submit">Talep Gönder</button>
+              <p class="modal__note">
+                Formu göndererek sizinle telefon veya mesaj yoluyla iletişime
+                geçmemizi kabul etmiş olursunuz.
+              </p>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <main class="main" role="main">
+        <main class="offers-page">
+          <section class="offers-hero">
+            <div class="offers-hero__inner">
+              <div class="offers-hero__content">
+                <h1 class="offers-hero__title">
+                  Güncel Kampanyalar ve Özel Teklifler
+                </h1>
+                <p class="offers-hero__subtitle">
+                  unispherezone’da sıfır ve ikinci el araçlarda dönemsel
+                  avantajlar, esnek kredi fırsatları ve takas destekleriyle
+                  bütçenize uygun çözümler sunuyoruz. Aşağıdan sizin için en
+                  uygun kampanyayı seçin, detayları inceleyin ve hemen başvurun.
+                </p>
+
+                <div class="offers-hero__highlights">
+                  <div class="offers-hero__pill">
+                    <span class="offers-hero__pill-dot"></span>
+                    <span>Seçilmiş modellerde düşük faizli kredi</span>
+                  </div>
+                  <div class="offers-hero__pill">
+                    <span
+                      class="offers-hero__pill-dot offers-hero__pill-dot--alt"
+                    ></span>
+                    <span>Takas ile ekstra indirim fırsatı</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="offers-hero__visual">
+                <div class="offers-hero__image-wrapper">
+                  <img
+                    src="images/offers-hero.webp"
+                    alt="Kampanyalı araç görseli"
+                    class="offers-hero__image"
+                  />
+                  <div class="offers-hero__image-overlay"></div>
+                  <div class="offers-hero__badge">
+                    <span>Bu ayın öne çıkan kampanyası</span>
+                    <strong>Sıfır elektrikli SUV’larda özel faiz oranı</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="offers-tabs">
+            <div class="offers-tabs__inner">
+              <div class="offers-tabs__controls" role="tablist">
+                <button
+                  class="offers-tabs__btn is-active"
+                  type="button"
+                  data-offers-tab="all"
+                >
+                  Tüm Kampanyalar
+                </button>
+                <button
+                  class="offers-tabs__btn"
+                  type="button"
+                  data-offers-tab="new"
+                >
+                  Sıfır Araçlar
+                </button>
+                <button
+                  class="offers-tabs__btn"
+                  type="button"
+                  data-offers-tab="used"
+                >
+                  İkinci El &amp; Takas
+                </button>
+                <button
+                  class="offers-tabs__btn"
+                  type="button"
+                  data-offers-tab="finance"
+                >
+                  Kredi &amp; Sigorta
+                </button>
+              </div>
+
+              <p class="offers-tabs__note">
+                Kampanya detayları stok ve banka koşullarına göre değişiklik
+                gösterebilir. En güncel bilgiler için formu doldurarak
+                danışmanlarımızla iletişime geçin.
+              </p>
+            </div>
+          </section>
+
+          <section class="offers-list">
+            <div class="offers-list__inner">
+              <article class="offer-card" data-offers-category="new finance">
+                <div class="offer-card__media">
+                  <img
+                    src="images/offer-new-ev.webp"
+                    alt="Elektrikli SUV kampanyası"
+                    class="offer-card__image"
+                  />
+                  <span class="offer-card__tag">Sıfır Elektrikli SUV</span>
+                </div>
+
+                <div class="offer-card__content">
+                  <h2 class="offer-card__title">
+                    Elektrikli Premium SUV’larda Özel Faiz Kampanyası
+                  </h2>
+                  <p class="offer-card__excerpt">
+                    Seçilmiş 2025 elektrikli SUV modellerinde avantajlı faiz
+                    oranları ve esnek vade seçenekleriyle çevre dostu sürüşe
+                    geçiş yapın. Şehir içi ve uzun yol menzil desteği ile konfor
+                    ve verimlilik bir arada.
+                  </p>
+
+                  <ul class="offer-card__list">
+                    <li>%0,89’dan başlayan faiz oranları</li>
+                    <li>12–36 ay arası esnek vade seçenekleri</li>
+                    <li>Hızlandırılmış kredi ön onay süreci</li>
+                    <li>
+                      Wallbox / ev tipi şarj ünitesi için ek avantajlar (model
+                      bazlı)
+                    </li>
+                  </ul>
+
+                  <div class="offer-card__meta">
+                    <span class="offer-card__label">Son başvuru tarihi:</span>
+                    <span class="offer-card__value">30 Haziran 2025</span>
+                  </div>
+
+                  <div class="offer-card__actions">
+                    <button
+                      class="offer-card__btn-primary"
+                      type="button"
+                      data-open-modal
+                    >
+                      Teklif Al ve Başvur
+                    </button>
+                    <button
+                      class="offer-card__btn-secondary"
+                      type="button"
+                      data-offer-toggle
+                    >
+                      Detayları Göster
+                    </button>
+                  </div>
+
+                  <div class="offer-card__details">
+                    <p>
+                      Kampanyaya dahil modeller, stok ve banka kredi
+                      politikalarına göre değişiklik gösterebilir. Kredi
+                      değerlendirme süreci, ilgili bankanın onayına tabidir. Net
+                      maliyet tablosu, kişisel ödeme planınıza göre
+                      danışmanlarımız tarafından paylaşılacaktır.
+                    </p>
+                    <p>
+                      Başvurunuz sonrasında, ihtiyacınıza uygun menzil, donanım
+                      paketi ve donanım seviyesini birlikte belirleyerek en
+                      doğru elektrikli SUV’yi seçmenize yardımcı oluyoruz.
+                    </p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="offer-card" data-offers-category="new">
+                <div class="offer-card__media">
+                  <img
+                    src="images/offer-new-sedan.webp"
+                    alt="Sıfır sedan kampanyası"
+                    class="offer-card__image"
+                  />
+                  <span class="offer-card__tag">Sıfır Sedan</span>
+                </div>
+
+                <div class="offer-card__content">
+                  <h2 class="offer-card__title">
+                    Sport Sedan Modellerde Lansmana Özel Fiyatlar
+                  </h2>
+                  <p class="offer-card__excerpt">
+                    Dinamik sürüş sevenler için, sınırlı sayıda sport sedan
+                    modelinde lansman dönemine özel indirimler ve donanım
+                    paketlerinde avantajlı kombinasyonlar sunuyoruz.
+                  </p>
+
+                  <ul class="offer-card__list">
+                    <li>Lansmana özel anahtar teslim fiyat avantajı</li>
+                    <li>Opsiyon paketlerinde kombine indirim fırsatları</li>
+                    <li>Test sürüşü için öncelikli randevu imkânı</li>
+                    <li>Genişletilmiş garanti paketlerinde özel teklifler</li>
+                  </ul>
+
+                  <div class="offer-card__meta">
+                    <span class="offer-card__label">Stok durumu:</span>
+                    <span class="offer-card__value">Sınırlı sayıda araç</span>
+                  </div>
+
+                  <div class="offer-card__actions">
+                    <button
+                      class="offer-card__btn-primary"
+                      type="button"
+                      data-open-modal
+                    >
+                      Test Sürüşü Randevusu Al
+                    </button>
+                    <button
+                      class="offer-card__btn-secondary"
+                      type="button"
+                      data-offer-toggle
+                    >
+                      Detayları Göster
+                    </button>
+                  </div>
+
+                  <div class="offer-card__details">
+                    <p>
+                      Kampanyaya dahil donanım seviyeleri ve renk seçenekleri
+                      stok durumuna göre değişir. En güncel stok listesini
+                      görmek ve size uygun kombinasyonu oluşturmak için formu
+                      doldurmanız yeterlidir; danışmanlarımız sizinle iletişime
+                      geçer.
+                    </p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="offer-card" data-offers-category="used">
+                <div class="offer-card__media">
+                  <img
+                    src="images/offer-used-suv.webp"
+                    alt="İkinci el SUV kampanyası"
+                    class="offer-card__image"
+                  />
+                  <span class="offer-card__tag">İkinci El &amp; Takas</span>
+                </div>
+
+                <div class="offer-card__content">
+                  <h2 class="offer-card__title">
+                    Takas ile İkinci El SUV’larda Ekstra İndirim
+                  </h2>
+                  <p class="offer-card__excerpt">
+                    Mevcut aracınızı değerinde alıyor, seçili ikinci el SUV
+                    modellerinde hem takas hem de ek indirim seçenekleri
+                    sunuyoruz. Onaylı ekspertiz raporu ile sürprize yer yok.
+                  </p>
+
+                  <ul class="offer-card__list">
+                    <li>Mevcut aracınız için hızlı ön değerleme</li>
+                    <li>Yerinde ekspertiz ve şeffaf raporlama</li>
+                    <li>Takas yapılan araçlarda ek indirim fırsatı</li>
+                    <li>Kısa sürede devir ve teslim süreci</li>
+                  </ul>
+
+                  <div class="offer-card__meta">
+                    <span class="offer-card__label"
+                      >Geçerli olduğu araçlar:</span
+                    >
+                    <span class="offer-card__value"
+                      >Onaylı ikinci el SUV stoğu</span
+                    >
+                  </div>
+
+                  <div class="offer-card__actions">
+                    <button
+                      class="offer-card__btn-primary"
+                      type="button"
+                      data-open-modal
+                    >
+                      Aracımı Takasa Getirmek İstiyorum
+                    </button>
+                    <button
+                      class="offer-card__btn-secondary"
+                      type="button"
+                      data-offer-toggle
+                    >
+                      Detayları Göster
+                    </button>
+                  </div>
+
+                  <div class="offer-card__details">
+                    <p>
+                      Takas sürecinde, önce aracınızın hızlı online ön
+                      değerlemesini yapıyor, ardından yerinde ekspertizle kesin
+                      fiyatı birlikte netleştiriyoruz. Değerleme süreci boyunca
+                      tüm kalemler şeffaf şekilde paylaşılır.
+                    </p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="offer-card" data-offers-category="used">
+                <div class="offer-card__media">
+                  <img
+                    src="images/offer-used-sedan.webp"
+                    alt="Onaylı ikinci el sedan"
+                    class="offer-card__image"
+                  />
+                  <span class="offer-card__tag">Onaylı İkinci El</span>
+                </div>
+
+                <div class="offer-card__content">
+                  <h2 class="offer-card__title">
+                    Onaylı İkinci El Sedanlarda 1 Yıl Ek Garanti
+                  </h2>
+                  <p class="offer-card__excerpt">
+                    Seçilmiş ikinci el sedan modellerinde, motor ve aktarma
+                    organlarını kapsayan 1 yıl ek garanti ile ekstra güvence
+                    sağlıyoruz.
+                  </p>
+
+                  <ul class="offer-card__list">
+                    <li>Detaylı ekspertiz ve kilometre doğrulaması</li>
+                    <li>Onaylı servis geçmişi kontrolü</li>
+                    <li>Belirli parçalar için 1 yıl ek garanti</li>
+                    <li>İsteğe bağlı yol yardım paketi</li>
+                  </ul>
+
+                  <div class="offer-card__meta">
+                    <span class="offer-card__label">Kapsam:</span>
+                    <span class="offer-card__value"
+                      >Program dahilindeki sedan modelleri</span
+                    >
+                  </div>
+
+                  <div class="offer-card__actions">
+                    <button
+                      class="offer-card__btn-primary"
+                      type="button"
+                      data-open-modal
+                    >
+                      Uygun Araçları Görmek İstiyorum
+                    </button>
+                    <button
+                      class="offer-card__btn-secondary"
+                      type="button"
+                      data-offer-toggle
+                    >
+                      Detayları Göster
+                    </button>
+                  </div>
+
+                  <div class="offer-card__details">
+                    <p>
+                      Ek garanti kapsamı, aracın yaşı, kilometresi ve
+                      marka/model özelliklerine göre farklılık gösterebilir. Tüm
+                      kapsam detayları, sözleşme öncesi size yazılı olarak
+                      sunulur.
+                    </p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="offer-card" data-offers-category="finance">
+                <div class="offer-card__media">
+                  <img
+                    src="images/offer-finance.webp"
+                    alt="Kredi ve finans kampanyası"
+                    class="offer-card__image"
+                  />
+                  <span class="offer-card__tag">Kredi &amp; Finans</span>
+                </div>
+
+                <div class="offer-card__content">
+                  <h2 class="offer-card__title">
+                    Farklı Bütçelere Uygun Esnek Kredi Paketleri
+                  </h2>
+                  <p class="offer-card__excerpt">
+                    Birden fazla banka ile çalışarak, farklı gelir seviyelerine
+                    uygun kredi alternatiflerini karşılaştırmanıza yardımcı
+                    oluyoruz. Tek seferde birden fazla bankadan ön teklif
+                    alabilirsiniz.
+                  </p>
+
+                  <ul class="offer-card__list">
+                    <li>Birden fazla bankadan alternatif kredi teklifleri</li>
+                    <li>Peşinat ve vade için kişiye özel senaryolar</li>
+                    <li>Kredi sürecinde uçtan uca danışmanlık</li>
+                    <li>Sigorta ve kasko paketleriyle birlikte fiyatlama</li>
+                  </ul>
+
+                  <div class="offer-card__meta">
+                    <span class="offer-card__label">Avantaj:</span>
+                    <span class="offer-card__value"
+                      >Karşılaştırmalı maliyet tablosu</span
+                    >
+                  </div>
+
+                  <div class="offer-card__actions">
+                    <button
+                      class="offer-card__btn-primary"
+                      type="button"
+                      data-open-modal
+                    >
+                      Kredi Ön Onayı İstiyorum
+                    </button>
+                    <button
+                      class="offer-card__btn-secondary"
+                      type="button"
+                      data-offer-toggle
+                    >
+                      Detayları Göster
+                    </button>
+                  </div>
+
+                  <div class="offer-card__details">
+                    <p>
+                      Kredi kullanımı, bankaların gelir belgesi ve kredi notu
+                      kriterlerine göre değerlendirilir. Başvuru sürecinizde,
+                      ödeme gücünüzü zorlamayan taksit tutarlarını birlikte
+                      planlıyoruz.
+                    </p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="offer-card" data-offers-category="service">
+                <div class="offer-card__media">
+                  <img
+                    src="images/offer-service.webp"
+                    alt="Servis ve bakım kampanyası"
+                    class="offer-card__image"
+                  />
+                  <span class="offer-card__tag">Servis &amp; Bakım</span>
+                </div>
+
+                <div class="offer-card__content">
+                  <h2 class="offer-card__title">
+                    Bakım Paketlerinde Sabit Fiyat Garantisi
+                  </h2>
+                  <p class="offer-card__excerpt">
+                    Belirli kilometre aralıkları için sabit fiyatlı bakım
+                    paketlerimizle, hem işçilik hem de parça maliyetlerini
+                    öngörülebilir hale getiriyoruz.
+                  </p>
+
+                  <ul class="offer-card__list">
+                    <li>Periyodik bakım için sabit paket fiyatları</li>
+                    <li>Orijinal veya eşdeğer yedek parça seçenekleri</li>
+                    <li>Online randevu ve hızlı teslim</li>
+                    <li>Servis sonrası detaylı kontrol raporu</li>
+                  </ul>
+
+                  <div class="offer-card__meta">
+                    <span class="offer-card__label">Geçerlilik:</span>
+                    <span class="offer-card__value"
+                      >Yetkili servis noktalarımız</span
+                    >
+                  </div>
+
+                  <div class="offer-card__actions">
+                    <button
+                      class="offer-card__btn-primary"
+                      type="button"
+                      data-open-modal
+                    >
+                      Bakım Randevusu Oluştur
+                    </button>
+                    <button
+                      class="offer-card__btn-secondary"
+                      type="button"
+                      data-offer-toggle
+                    >
+                      Detayları Göster
+                    </button>
+                  </div>
+
+                  <div class="offer-card__details">
+                    <p>
+                      Bakım paketleri, araç segmenti ve motor tipine göre
+                      değişiklik gösterir. Size en uygun paketi belirlemek için
+                      plaka veya şasi numaranızla başvurabilirsiniz.
+                    </p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section class="offers-steps">
+            <div class="offers-steps__inner">
+              <h2 class="offers-steps__title">
+                Kampanyalardan Nasıl Yararlanırım?
+              </h2>
+
+              <div class="offers-steps__grid">
+                <div class="offers-step">
+                  <div class="offers-step__badge">1</div>
+                  <h3 class="offers-step__title">Kampanyayı Seç</h3>
+                  <p class="offers-step__text">
+                    İhtiyacına uygun olan kampanyayı belirle: sıfır araç, ikinci
+                    el, takas veya kredi &amp; sigorta.
+                  </p>
+                </div>
+                <div class="offers-step">
+                  <div class="offers-step__badge">2</div>
+                  <h3 class="offers-step__title">Formu Doldur</h3>
+                  <p class="offers-step__text">
+                    Kısa başvuru formu ile bize ulaş, sana özel senaryoları
+                    hazırlayalım.
+                  </p>
+                </div>
+                <div class="offers-step">
+                  <div class="offers-step__badge">3</div>
+                  <h3 class="offers-step__title">Ön Değerlendirme</h3>
+                  <p class="offers-step__text">
+                    Danışmanlarımız, bütçene ve ihtiyaçlarına göre en uygun
+                    çözümü seninle birlikte netleştirir.
+                  </p>
+                </div>
+                <div class="offers-step">
+                  <div class="offers-step__badge">4</div>
+                  <h3 class="offers-step__title">Sözleşme &amp; Teslimat</h3>
+                  <p class="offers-step__text">
+                    Evraklar tamamlandığında, aracı teslim alır ve kampanyadan
+                    tam olarak faydalanırsın.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="offers-faq">
+            <div class="offers-faq__inner">
+              <h2 class="offers-faq__title">Sık Sorulan Sorular</h2>
+
+              <div class="offers-faq__list">
+                <div class="offers-faq__item">
+                  <button
+                    class="offers-faq__question"
+                    type="button"
+                    data-faq-toggle
+                  >
+                    Kredi kampanyalarından yararlanmak için hangi belgelere
+                    ihtiyacım var?
+                  </button>
+                  <div class="offers-faq__answer">
+                    <p>
+                      Genellikle kimlik fotokopisi, gelir belgesi (maaş bordrosu
+                      veya beyan), ikametgah veya adres beyanı yeterlidir.
+                      Çalışma durumuna ve bankaya göre ek belgeler istenebilir.
+                      Başvuru yaptığınızda, danışmanlarımız size özel net belge
+                      listesini iletir.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="offers-faq__item">
+                  <button
+                    class="offers-faq__question"
+                    type="button"
+                    data-faq-toggle
+                  >
+                    Takas kampanyasından yararlanmak için aracımın yaşı ve
+                    kilometresi önemli mi?
+                  </button>
+                  <div class="offers-faq__answer">
+                    <p>
+                      Evet, takas değeriniz; aracınızın yaşı, kilometresi, hasar
+                      geçmişi ve genel kondisyonuna göre belirlenir. Çok eski
+                      veya yüksek kilometreli araçlar için farklı değerlendirme
+                      kriterleri uygulanabilir ancak çoğu durumda bir çözüm
+                      üretmeye çalışıyoruz.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="offers-faq__item">
+                  <button
+                    class="offers-faq__question"
+                    type="button"
+                    data-faq-toggle
+                  >
+                    Kampanyalar tüm stok için mi geçerli, yoksa belirli
+                    araçlarla mı sınırlı?
+                  </button>
+                  <div class="offers-faq__answer">
+                    <p>
+                      Çoğu kampanya belirli modeller, donanım seviyeleri veya
+                      stoklarla sınırlıdır. Her kampanyanın açıklama kısmında
+                      kapsam bilgisi yer alır. En doğru ve güncel stok bilgisini
+                      almak için form üzerinden bize ulaşabilirsiniz.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="offers-faq__item">
+                  <button
+                    class="offers-faq__question"
+                    type="button"
+                    data-faq-toggle
+                  >
+                    Başvuru yaptıktan sonra ne kadar sürede dönüş alırım?
+                  </button>
+                  <div class="offers-faq__answer">
+                    <p>
+                      Çalışma saatleri içerisinde yapılan başvurulara genellikle
+                      aynı gün içinde, en geç 24 saat içinde dönüş yapıyoruz.
+                      Kredi değerlendirmesi gereken durumlarda, banka
+                      süreçlerine bağlı olarak süre uzayabilir.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="offers-cta">
+            <div class="offers-cta__inner">
+              <h2 class="offers-cta__title">
+                Kampanyalar Hakkında En Doğru Bilgiyi Almak İster misiniz?
+              </h2>
+              <p class="offers-cta__text">
+                Kısa bir görüşme ile hem kampanya detaylarını netleştirebilir,
+                hem de size en uygun ödeme planını birlikte oluşturabiliriz.
+                Formu doldurun, danışmanlarımız en kısa sürede sizi arasın.
+              </p>
+              <button class="offers-cta__btn" type="button" data-open-modal>
+                Kampanyalar İçin Beni Arayın
+              </button>
+            </div>
+          </section>
+        </main>
+      </main>
+
+      <footer class="footer">
+        <div class="footer__inner">
+          <div class="footer__col footer__col--brand">
+            <a href="/" class="footer__logo">
+              <div class="footer__logo-mark">UZ</div>
+              <div class="footer__logo-text">
+                <span class="footer__logo-name">unispherezone</span>
+                <span class="footer__logo-tagline">Premium Oto Deneyimi</span>
+              </div>
+            </a>
+            <p class="footer__desc">
+              Seçilmiş araçlar, şeffaf fiyatlandırma ve size özel otomobil
+              deneyimi. Test sürüşü ve teklif talepleriniz için her zaman
+              buradayız.
+            </p>
+          </div>
+
+          <div class="footer__col">
+            <h4 class="footer__col-title">Menü</h4>
+            <ul class="footer__nav">
+              <li><a href="/">Anasayfa</a></li>
+              <li><a href="cars.html">Araçlar</a></li>
+              <li><a href="/#features">Avantajlar</a></li>
+              <li><a href="/#howto">Nasıl Çalışır?</a></li>
+              <li><a href="about.html">Hakkımızda</a></li>
+              <li><a href="contact.html">İletişim</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h4 class="footer__col-title">İletişim</h4>
+            <ul class="footer__contacts">
+              <li>
+                <span>Adres</span>
+                <p>İstanbul, Maslak Mah. Modern Plaza No:14</p>
+              </li>
+              <li>
+                <span>Telefon</span>
+                <p><a href="tel:+905557373045">+90 (555) 737 30 45</a></p>
+              </li>
+              <li>
+                <span>E-posta</span>
+                <p>
+                  <a href="mailto:info@unispherezone.com"
+                    >info@unispherezone.com</a
+                  >
+                </p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h4 class="footer__col-title">Bizi Takip Edin</h4>
+            <div class="footer__socials">
+              <a href="https://www.instagram.com/" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect
+                    x="3"
+                    y="3"
+                    width="18"
+                    height="18"
+                    rx="5"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="4"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                  <circle cx="17" cy="7" r="1" fill="currentColor" />
+                </svg>
+              </a>
+              <a href="https://www.facebook.com/" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M14 8h2V4h-2a4 4 0 00-4 4v2H8v4h2v6h4v-6h2.2L17 10h-3V8a1 1 0 011-1z"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+              <a href="https://www.youtube.com/" aria-label="YouTube">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect
+                    x="3"
+                    y="7"
+                    width="18"
+                    height="10"
+                    rx="3"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                  <path d="M11 10v4l4-2-4-2z" fill="currentColor" />
+                </svg>
+              </a>
+            </div>
+
+            <button class="footer__btn" type="button" data-open-modal>
+              Teklif Al
+            </button>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <div class="footer__bottom-inner">
+            <span class="footer__copy">
+              © <span id="footerYear"></span> unispherezone. Tüm hakları
+              saklıdır.
+            </span>
+            <div class="footer__bottom-links">
+              <a href="privacy.html">Gizlilik Politikası</a>
+              <a href="cookies.html">Çerez Politikası</a>
+              <a href="terms.html">Kullanım Şartları</a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        const tabButtons = document.querySelectorAll('[data-offers-tab]')
+        const offerCards = document.querySelectorAll('.offer-card')
+
+        function applyTabFilter(category) {
+          offerCards.forEach((card) => {
+            const cardCats = (
+              card.getAttribute('data-offers-category') || ''
+            ).split(' ')
+            const show = category === 'all' || cardCats.includes(category)
+            card.style.display = show ? '' : 'none'
+          })
+        }
+
+        tabButtons.forEach((btn) => {
+          btn.addEventListener('click', function () {
+            const category = this.getAttribute('data-offers-tab')
+            tabButtons.forEach((b) => b.classList.remove('is-active'))
+            this.classList.add('is-active')
+            applyTabFilter(category)
+          })
+        })
+
+        applyTabFilter('all')
+
+        document.querySelectorAll('[data-offer-toggle]').forEach((btn) => {
+          btn.addEventListener('click', function () {
+            const card = this.closest('.offer-card')
+            if (!card) return
+            const isOpen = card.classList.toggle('is-open')
+            this.textContent = isOpen ? 'Detayları Gizle' : 'Detayları Göster'
+          })
+        })
+
+        document.querySelectorAll('[data-faq-toggle]').forEach((btn) => {
+          btn.addEventListener('click', function () {
+            const item = this.closest('.offers-faq__item')
+            if (!item) return
+            item.classList.toggle('is-open')
+          })
+        })
+      })
+    </script>
+
+    <script src="js/index.js"></script>
+  </body>
+</html>

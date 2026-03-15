@@ -1,0 +1,804 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="unispherezone, modern ve güvenilir otomobil seçenekleri sunan yenilikçi bir platformdur. Sıfır ve ikinci el araçlarda şeffaf süreçler, uzman danışmanlık ve konforlu satın alma deneyimi ile hayalinizdeki otomobile kolayca ulaşmanızı sağlarız."
+    />
+    <title>
+      Unispherezone Hakkında | Güvenilir Araçlarda Yeni Nesil Otomotiv Deneyimi
+    </title>
+    <link
+      rel="icon"
+      type="image/png"
+      href="images/favicon/favicon-96x96.png"
+      sizes="96x96"
+    />
+    <link rel="icon" type="image/svg+xml" href="images/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="images/favicon/favicon.ico" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="images/favicon/apple-touch-icon.png"
+    />
+    <link rel="manifest" href="images/favicon/site.webmanifest" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <body>
+    <div class="layout">
+      <header class="header">
+        <div class="header__inner">
+          <a href="/" class="header__logo" aria-label="unispherezone ana sayfa">
+            <div class="header__logo-mark">UZ</div>
+            <div class="header__logo-text">
+              <span class="header__logo-name">unispherezone</span>
+              <span class="header__logo-tagline">Premium Oto Deneyimi</span>
+            </div>
+          </a>
+
+          <nav class="header__nav" aria-label="Ana menü">
+            <ul class="header__nav-list">
+              <li><a class="header__nav-link" href="/">Anasayfa</a></li>
+              <li><a class="header__nav-link" href="cars.html">Araçlar</a></li>
+              <li>
+                <a class="header__nav-link" href="offers.html">Kampanyalar</a>
+              </li>
+              <li>
+                <a class="header__nav-link" href="services.html">Hizmetler</a>
+              </li>
+              <li>
+                <a class="header__nav-link" href="about.html">Hakkımızda</a>
+              </li>
+              <li>
+                <a class="header__nav-link" href="contact.html">İletişim</a>
+              </li>
+            </ul>
+          </nav>
+
+          <div class="header__cta-group">
+            <div class="header__phone">
+              <span class="header__phone-label">7/24 Destek</span>
+              <span class="header__phone-number">+90 (555) 737 30 45</span>
+            </div>
+            <button class="header__btn" type="button" data-open-modal>
+              Test Sürüşü Rezervasyonu
+            </button>
+          </div>
+
+          <button
+            class="header__burger"
+            type="button"
+            aria-label="Mobil menüyü aç / kapat"
+            aria-expanded="false"
+          >
+            <span class="header__burger-line"></span>
+            <span class="header__burger-line"></span>
+            <span class="header__burger-line"></span>
+          </button>
+        </div>
+
+        <div class="header__nav-mobile" aria-hidden="true">
+          <div class="header__nav-mobile-overlay"></div>
+          <div class="header__nav-mobile-panel">
+            <ul class="header__nav-mobile-list">
+              <li>
+                <a href="/" class="header__nav-mobile-link" data-mobile-link>
+                  <span>01</span>
+                  <strong>Anasayfa</strong>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="cars.html"
+                  class="header__nav-mobile-link"
+                  data-mobile-link
+                >
+                  <span>02</span>
+                  <strong>Araç Filomuz</strong>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="offers.html"
+                  class="header__nav-mobile-link"
+                  data-mobile-link
+                >
+                  <span>03</span>
+                  <strong>Kampanyalar</strong>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="services.html"
+                  class="header__nav-mobile-link"
+                  data-mobile-link
+                >
+                  <span>04</span>
+                  <strong>Satış &amp; Sonrası</strong>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="about.html"
+                  class="header__nav-mobile-link"
+                  data-mobile-link
+                >
+                  <span>05</span>
+                  <strong>Hakkımızda</strong>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="contact.html"
+                  class="header__nav-mobile-link"
+                  data-mobile-link
+                >
+                  <span>06</span>
+                  <strong>İletişim</strong>
+                </a>
+              </li>
+            </ul>
+
+            <div class="header__nav-mobile-footer">
+              <div class="header__nav-mobile-phone">
+                <span>Bize Ulaşın</span>
+                <span>+90 (555) 737 30 45</span>
+              </div>
+              <button class="header__btn" type="button" data-open-modal>
+                Hemen Teklif Al
+              </button>
+              <p class="header__nav-mobile-note">
+                unispherezone ile hayalinizdeki araca daha hızlı ve şeffaf
+                adımlarla ulaşın.
+              </p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="modal__overlay" data-modal-close></div>
+        <div class="modal__dialog">
+          <div class="modal__header">
+            <div>
+              <h2 class="modal__title">Test sürüşü veya teklif isteği</h2>
+              <p class="modal__subtitle">
+                Bilgilerinizi bırakın, danışmanlarımız en kısa sürede sizinle
+                iletişime geçsin.
+              </p>
+            </div>
+            <button
+              class="modal__close"
+              type="button"
+              data-modal-close
+              aria-label="Pencereyi kapat"
+            >
+              &times;
+            </button>
+          </div>
+
+          <form class="modal__form" id="requestForm">
+            <div class="modal__field">
+              <label class="modal__label" for="name">Adınız Soyadınız</label>
+              <input
+                class="modal__input"
+                id="name"
+                name="name"
+                type="text"
+                placeholder="Örnek: Ahmet Yılmaz"
+                required
+              />
+            </div>
+
+            <div class="modal__field">
+              <label class="modal__label" for="phone">Telefon numaranız</label>
+              <input
+                class="modal__input"
+                id="phone"
+                name="phone"
+                type="tel"
+                placeholder="+90"
+                required
+              />
+            </div>
+
+            <div class="modal__field">
+              <label class="modal__label" for="car"
+                >İlgilendiğiniz araç / model</label
+              >
+              <input
+                class="modal__input"
+                id="car"
+                name="car"
+                type="text"
+                placeholder="Örnek: SUV, elektrikli, marka / model"
+              />
+            </div>
+
+            <div class="modal__field">
+              <label class="modal__label" for="message"
+                >Notunuz (isteğe bağlı)</label
+              >
+              <textarea
+                class="modal__textarea"
+                id="message"
+                name="message"
+                placeholder="Tercih ettiğiniz saat, bütçe aralığı vb."
+              ></textarea>
+            </div>
+
+            <div class="modal__footer">
+              <button class="modal__submit" type="submit">Talep Gönder</button>
+              <p class="modal__note">
+                Formu göndererek sizinle telefon veya mesaj yoluyla iletişime
+                geçmemizi kabul etmiş olursunuz.
+              </p>
+            </div>
+          </form>
+        </div>
+      </div>
+      <main class="about-page">
+        <section class="about-hero">
+          <div class="about-hero__inner">
+            <div class="about-hero__content">
+              <h1 class="about-hero__title">unispherezone ile Tanışın</h1>
+              <p class="about-hero__subtitle">
+                unispherezone, otomobil satın alma sürecini daha şeffaf,
+                anlaşılır ve keyifli hale getirmek için kurulmuş yeni nesil bir
+                oto platformudur. Sıfır ve ikinci el araçlarda güvenilir bilgi,
+                profesyonel danışmanlık ve hızlı teslimat odağında çalışıyoruz.
+              </p>
+
+              <div class="about-hero__highlights">
+                <div class="about-hero__pill">
+                  <span class="about-hero__pill-dot"></span>
+                  <span>Onaylı araç geçmişi &amp; ekspertiz</span>
+                </div>
+                <div class="about-hero__pill">
+                  <span
+                    class="about-hero__pill-dot about-hero__pill-dot--alt"
+                  ></span>
+                  <span>Şeffaf fiyatlandırma, gizli masraf yok</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-hero__visual">
+              <div class="about-hero__image-wrapper">
+                <img
+                  src="images/about-hero.webp"
+                  alt="unispherezone hakkında"
+                  class="about-hero__image"
+                />
+                <div class="about-hero__image-overlay"></div>
+                <div class="about-hero__badge">
+                  <span>Otomobilde yeni bakış açısı</span>
+                  <strong>Güvenilir, şeffaf, kullanıcı odaklı.</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="about-stats">
+          <div class="about-stats__inner">
+            <div class="about-stats__grid">
+              <div class="about-stat">
+                <div class="about-stat__label">Teslim Edilen Araç</div>
+                <div class="about-stat__value" data-about-counter="850">0</div>
+                <p class="about-stat__note">
+                  Son yıllarda farklı segmentlerden yüzlerce araç teslim ettik.
+                </p>
+              </div>
+
+              <div class="about-stat">
+                <div class="about-stat__label">Müşteri Memnuniyeti</div>
+                <div class="about-stat__value" data-about-counter="97">%0</div>
+                <p class="about-stat__note">
+                  Memnuniyet oranımızı düzenli olarak ölçüyor ve
+                  iyileştiriyoruz.
+                </p>
+              </div>
+
+              <div class="about-stat">
+                <div class="about-stat__label">Ortalama Teslim Süresi</div>
+                <div class="about-stat__value" data-about-counter="5">0</div>
+                <p class="about-stat__note">
+                  Uygun stoklu araçlarda teslim süresi çoğunlukla birkaç gün
+                  içinde.
+                </p>
+              </div>
+
+              <div class="about-stat">
+                <div class="about-stat__label">
+                  Çalıştığımız Banka &amp; Çözüm Ortağı
+                </div>
+                <div class="about-stat__value" data-about-counter="9">0</div>
+                <p class="about-stat__note">
+                  Farklı bütçelere uygun kredi ve sigorta alternatifleri
+                  sunuyoruz.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="about-story">
+          <div class="about-story__inner">
+            <div class="about-story__content">
+              <h2 class="about-section-title">Nasıl Başladık?</h2>
+              <p class="about-story__text">
+                unispherezone fikri, klasik galerilerde yaşanan belirsizlikleri
+                ve yetersiz bilgilendirmeyi ortadan kaldırma isteğiyle ortaya
+                çıktı. Amacımız; kullanıcının yanında duran, süreçleri açıkça
+                anlatan ve doğru aracı bulmasını gerçekten önemseyen bir yapı
+                kurmaktı.
+              </p>
+              <p class="about-story__text">
+                Bugün, dijital altyapımız ve uzman ekibimiz sayesinde; modeli
+                seçme, finansmanı planlama, takas, teslimat ve satış sonrası
+                desteğe kadar tüm adımları tek bir yerde topluyoruz.
+              </p>
+
+              <button
+                class="about-story__toggle"
+                type="button"
+                data-about-toggle
+              >
+                Hikayenin Devamını Oku
+              </button>
+
+              <div class="about-story__more">
+                <p>
+                  Klasik “sadece aracı satıp gitmek” yerine, uzun vadeli ilişki
+                  kurmayı tercih ediyoruz. Bu yüzden süreç boyunca avantajı ve
+                  riski sizin gözünüzden değerlendiriyor, hem bugün hem de
+                  gelecekte rahat edeceğiniz seçenekleri ön plana çıkarıyoruz.
+                </p>
+                <p>
+                  unispherezone ekibi; satış danışmanları, finans uzmanları ve
+                  teknik uzmanlardan oluşan kompakt bir yapıdır. Herkesin ortak
+                  noktası, otomobil tutkusunu profesyonel hizmetle buluşturma
+                  isteğidir.
+                </p>
+              </div>
+            </div>
+
+            <div class="about-story__timeline">
+              <h3 class="about-story__timeline-title">Kısa Yol Haritamız</h3>
+              <ul class="about-timeline">
+                <li class="about-timeline__item">
+                  <span class="about-timeline__year">2021</span>
+                  <div class="about-timeline__body">
+                    <h4>Fikir ve İlk Adımlar</h4>
+                    <p>
+                      Dijital odaklı, şeffaf bir otomobil deneyimi fikri ortaya
+                      çıktı.
+                    </p>
+                  </div>
+                </li>
+                <li class="about-timeline__item">
+                  <span class="about-timeline__year">2022</span>
+                  <div class="about-timeline__body">
+                    <h4>İlk Müşteriler &amp; İlk Teslimatlar</h4>
+                    <p>
+                      Seçilmiş araç stoğu ve sınırlı ekip ile operasyon başladı.
+                    </p>
+                  </div>
+                </li>
+                <li class="about-timeline__item">
+                  <span class="about-timeline__year">2023</span>
+                  <div class="about-timeline__body">
+                    <h4>Genişleyen Araç Filosu</h4>
+                    <p>
+                      Elektrikli ve hibrit modellerle birlikte ürün yelpazesi
+                      büyüdü.
+                    </p>
+                  </div>
+                </li>
+                <li class="about-timeline__item">
+                  <span class="about-timeline__year">2024+</span>
+                  <div class="about-timeline__body">
+                    <h4>Yeni Nesil Hizmetler</h4>
+                    <p>
+                      Online danışmanlık, kişiselleştirilmiş teklifler ve
+                      gelişmiş satış sonrası çözümler.
+                    </p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="about-values">
+          <div class="about-values__inner">
+            <h2 class="about-section-title">Bizi Farklı Kılan Değerler</h2>
+
+            <div class="about-values__grid">
+              <article class="about-value">
+                <div class="about-value__icon">
+                  <img src="images/value-transparency.png" alt="Şeffaflık" />
+                </div>
+                <h3 class="about-value__title">Şeffaflık</h3>
+                <p class="about-value__text">
+                  Tüm maliyet kalemlerini açıkça paylaşır, gizli masraflara yer
+                  vermeyiz. Araç geçmişini ve ekspertiz raporunu detaylarıyla
+                  aktarıyoruz.
+                </p>
+              </article>
+
+              <article class="about-value">
+                <div class="about-value__icon">
+                  <img src="images/value-trust.png" alt="Güven" />
+                </div>
+                <h3 class="about-value__title">Güven ve Tutarlılık</h3>
+                <p class="about-value__text">
+                  Söz verdiğimiz şartları teslim anına kadar korumaya özen
+                  gösterir, her durumda net ve anlaşılır iletişim kurarız.
+                </p>
+              </article>
+
+              <article class="about-value">
+                <div class="about-value__icon">
+                  <img src="images/value-expertise.png" alt="Uzmanlık" />
+                </div>
+                <h3 class="about-value__title">Uzmanlık</h3>
+                <p class="about-value__text">
+                  Piyasayı ve modelleri yakından takip ediyor, hangi araçların
+                  hangi kullanım senaryolarına uygun olduğunu objektif olarak
+                  paylaşıyoruz.
+                </p>
+              </article>
+
+              <article class="about-value">
+                <div class="about-value__icon">
+                  <img src="images/value-care.png" alt="Müşteri odaklılık" />
+                </div>
+                <h3 class="about-value__title">Müşteri Odaklılık</h3>
+                <p class="about-value__text">
+                  Sadece bugün için değil, uzun vadede de mutlu olacağınız
+                  çözümleri önceliklendiriyoruz.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="about-quality">
+          <div class="about-quality__inner">
+            <div class="about-quality__media">
+              <div class="about-quality__image-wrapper">
+                <img
+                  src="images/about-quality.webp"
+                  alt="Kalite ve ekspertiz"
+                  class="about-quality__image"
+                />
+                <div class="about-quality__image-overlay"></div>
+              </div>
+            </div>
+
+            <div class="about-quality__content">
+              <h2 class="about-section-title">Her Araç İçin Detaylı Kontrol</h2>
+              <p class="about-quality__text">
+                İkinci el araçlarda; motor, mekanik aksam, elektronik
+                bileşenler, iç-dış kozmetik ve sürüş testleri dahil kapsamlı bir
+                kontrol süreci uyguluyoruz. Amacımız, “sürprizsiz” bir satın
+                alma deneyimi sunmak.
+              </p>
+
+              <ul class="about-quality__list">
+                <li>Bağımsız veya çözüm ortağı ekspertizlerle detaylı rapor</li>
+                <li>Kilometre ve hasar geçmişi sorgulaması</li>
+                <li>Test sürüşü ile gerçek kullanım hissi</li>
+                <li>
+                  Satın alma öncesi tüm sorularınız için teknik danışmanlık
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="about-process">
+          <div class="about-process__inner">
+            <h2 class="about-section-title">
+              unispherezone ile Süreç Nasıl İşler?
+            </h2>
+
+            <div class="about-process__grid">
+              <article class="about-step">
+                <div class="about-step__badge">1</div>
+                <h3 class="about-step__title">İhtiyacı Anlama</h3>
+                <p class="about-step__text">
+                  Bütçenizi, kullanım alışkanlıklarınızı ve beklentilerinizi
+                  dinleyerek doğru segmenti belirliyoruz.
+                </p>
+              </article>
+
+              <article class="about-step">
+                <div class="about-step__badge">2</div>
+                <h3 class="about-step__title">Araç Önerileri</h3>
+                <p class="about-step__text">
+                  Sıfır veya ikinci el alternatiflerden, artı ve eksileriyle
+                  birlikte birkaç senaryo sunuyoruz.
+                </p>
+              </article>
+
+              <article class="about-step">
+                <div class="about-step__badge">3</div>
+                <h3 class="about-step__title">Finans &amp; Takas Planlama</h3>
+                <p class="about-step__text">
+                  Kredi, peşinat, takas ve sigorta seçeneklerini karşılaştırarak
+                  sizin için en uygun maliyet yapısını çıkarıyoruz.
+                </p>
+              </article>
+
+              <article class="about-step">
+                <div class="about-step__badge">4</div>
+                <h3 class="about-step__title">Sözleşme &amp; Teslimat</h3>
+                <p class="about-step__text">
+                  Evrakları tamamlayıp, son kontrollerden geçen aracı size
+                  teslim ediyoruz. Satış sonrası destek süreci ise burada
+                  başlıyor.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="about-faq">
+          <div class="about-faq__inner">
+            <h2 class="about-section-title">Sık Sorulan Sorular</h2>
+
+            <div class="about-faq__list">
+              <div class="about-faq__item">
+                <button
+                  class="about-faq__question"
+                  type="button"
+                  data-about-faq
+                >
+                  unispherezone bir galeri mi yoksa online platform mu?
+                </button>
+                <div class="about-faq__answer">
+                  <p>
+                    unispherezone, hem fiziksel araç stoğu bulunan hem de süreci
+                    dijital olarak kolaylaştıran hibrit bir yapıdır. Araçları
+                    fiziksel olarak görebilir, aynı zamanda sürecin büyük
+                    bölümünü online olarak yürütebilirsiniz.
+                  </p>
+                </div>
+              </div>
+
+              <div class="about-faq__item">
+                <button
+                  class="about-faq__question"
+                  type="button"
+                  data-about-faq
+                >
+                  Sadece belirli markalarla mı çalışıyorsunuz?
+                </button>
+                <div class="about-faq__answer">
+                  <p>
+                    Belirli markalara bağlı kalmak yerine, ihtiyaç ve bütçe
+                    odaklı öneriler sunuyoruz. Farklı markalardan, güvenilir
+                    geçmişe sahip araçları tercih etmeye çalışıyoruz.
+                  </p>
+                </div>
+              </div>
+
+              <div class="about-faq__item">
+                <button
+                  class="about-faq__question"
+                  type="button"
+                  data-about-faq
+                >
+                  Araç almadan önce danışmanlık alabilir miyim?
+                </button>
+                <div class="about-faq__answer">
+                  <p>
+                    Evet. Henüz karar aşamasındayken bile, bütçeniz ve kullanım
+                    planınızla ilgili sorularınızı yanıtlıyor; farklı
+                    senaryoları birlikte değerlendiriyoruz.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="about-cta">
+          <div class="about-cta__inner">
+            <h2 class="about-cta__title">
+              Sizi Tanıyalım, Doğru Aracı Birlikte Bulalım
+            </h2>
+            <p class="about-cta__text">
+              Kısa bir görüşme ile hem ihtiyaçlarınızı netleştirebilir, hem de
+              sizin için en mantıklı olan araç ve finansman seçeneklerini
+              birlikte analiz edebiliriz.
+            </p>
+            <button class="about-cta__btn" type="button" data-open-modal>
+              Danışmanla Görüşme Talep Et
+            </button>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="footer__inner">
+          <div class="footer__col footer__col--brand">
+            <a href="/" class="footer__logo">
+              <div class="footer__logo-mark">UZ</div>
+              <div class="footer__logo-text">
+                <span class="footer__logo-name">unispherezone</span>
+                <span class="footer__logo-tagline">Premium Oto Deneyimi</span>
+              </div>
+            </a>
+            <p class="footer__desc">
+              Seçilmiş araçlar, şeffaf fiyatlandırma ve size özel otomobil
+              deneyimi. Test sürüşü ve teklif talepleriniz için her zaman
+              buradayız.
+            </p>
+          </div>
+
+          <div class="footer__col">
+            <h4 class="footer__col-title">Menü</h4>
+            <ul class="footer__nav">
+              <li><a href="/">Anasayfa</a></li>
+              <li><a href="cars.html">Araçlar</a></li>
+              <li><a href="/#features">Avantajlar</a></li>
+              <li><a href="/#howto">Nasıl Çalışır?</a></li>
+              <li><a href="about.html">Hakkımızda</a></li>
+              <li><a href="contact.html">İletişim</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h4 class="footer__col-title">İletişim</h4>
+            <ul class="footer__contacts">
+              <li>
+                <span>Adres</span>
+                <p>İstanbul, Maslak Mah. Modern Plaza No:14</p>
+              </li>
+              <li>
+                <span>Telefon</span>
+                <p><a href="tel:+905557373045">+90 (555) 737 30 45</a></p>
+              </li>
+              <li>
+                <span>E-posta</span>
+                <p>
+                  <a href="mailto:info@unispherezone.com"
+                    >info@unispherezone.com</a
+                  >
+                </p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h4 class="footer__col-title">Bizi Takip Edin</h4>
+            <div class="footer__socials">
+              <a href="https://www.instagram.com/" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect
+                    x="3"
+                    y="3"
+                    width="18"
+                    height="18"
+                    rx="5"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="4"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                  <circle cx="17" cy="7" r="1" fill="currentColor" />
+                </svg>
+              </a>
+              <a href="https://www.facebook.com/" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M14 8h2V4h-2a4 4 0 00-4 4v2H8v4h2v6h4v-6h2.2L17 10h-3V8a1 1 0 011-1z"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+              <a href="https://www.youtube.com/" aria-label="YouTube">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect
+                    x="3"
+                    y="7"
+                    width="18"
+                    height="10"
+                    rx="3"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                  <path d="M11 10v4l4-2-4-2z" fill="currentColor" />
+                </svg>
+              </a>
+            </div>
+
+            <button class="footer__btn" type="button" data-open-modal>
+              Teklif Al
+            </button>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <div class="footer__bottom-inner">
+            <span class="footer__copy">
+              © <span id="footerYear"></span> unispherezone. Tüm hakları
+              saklıdır.
+            </span>
+            <div class="footer__bottom-links">
+              <a href="privacy.html">Gizlilik Politikası</a>
+              <a href="cookies.html">Çerez Politikası</a>
+              <a href="terms.html">Kullanım Şartları</a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        const storyToggle = document.querySelector('[data-about-toggle]')
+        const storyMore = document.querySelector('.about-story__more')
+
+        if (storyToggle && storyMore) {
+          storyToggle.addEventListener('click', function () {
+            const isOpen =
+              storyMore.style.maxHeight && storyMore.style.maxHeight !== '0px'
+            if (isOpen) {
+              storyMore.style.maxHeight = '0px'
+              storyToggle.textContent = 'Hikayenin Devamını Oku'
+            } else {
+              storyMore.style.maxHeight = storyMore.scrollHeight + 'px'
+              storyToggle.textContent = 'Daha Az Göster'
+            }
+          })
+        }
+
+        document.querySelectorAll('[data-about-faq]').forEach((btn) => {
+          btn.addEventListener('click', function () {
+            const item = this.closest('.about-faq__item')
+            if (!item) return
+            item.classList.toggle('is-open')
+          })
+        })
+
+        const counters = document.querySelectorAll('[data-about-counter]')
+        counters.forEach((el) => {
+          const target =
+            parseInt(el.getAttribute('data-about-counter'), 10) || 0
+          let current = 0
+          const step = Math.max(1, Math.round(target / 60))
+
+          const timer = setInterval(() => {
+            current += step
+            if (current >= target) {
+              current = target
+              clearInterval(timer)
+            }
+            if (el.textContent.trim().startsWith('%')) {
+              el.textContent = '%' + current
+            } else {
+              el.textContent = current
+            }
+          }, 20)
+        })
+      })
+    </script>
+
+    <script src="js/index.js"></script>
+  </body>
+</html>

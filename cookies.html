@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="unispherezone’da çerezlerin nasıl kullanıldığını, sürüş deneyiminizi kişiselleştirmek için hangi verilerin işlendiğini ve tercihlerinizi nasıl yönetebileceğinizi keşfedin. Gizliliğiniz bizim için her zaman önceliktir."
+    />
+    <title>
+      unispherezone Çerez Politikası | Kullanım Amaçları ve Tercih Yönetimi
+    </title>
+    <link
+      rel="icon"
+      type="image/png"
+      href="images/favicon/favicon-96x96.png"
+      sizes="96x96"
+    />
+    <link rel="icon" type="image/svg+xml" href="images/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="images/favicon/favicon.ico" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="images/favicon/apple-touch-icon.png"
+    />
+    <link rel="manifest" href="images/favicon/site.webmanifest" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <body>
+    <div class="layout">
+      <header class="header">
+        <div class="header__inner">
+          <a href="/" class="header__logo" aria-label="unispherezone ana sayfa">
+            <div class="header__logo-mark">UZ</div>
+            <div class="header__logo-text">
+              <span class="header__logo-name">unispherezone</span>
+              <span class="header__logo-tagline">Premium Oto Deneyimi</span>
+            </div>
+          </a>
+
+          <nav class="header__nav" aria-label="Ana menü">
+            <ul class="header__nav-list">
+              <li><a class="header__nav-link" href="/">Anasayfa</a></li>
+              <li><a class="header__nav-link" href="cars.html">Araçlar</a></li>
+              <li>
+                <a class="header__nav-link" href="offers.html">Kampanyalar</a>
+              </li>
+              <li>
+                <a class="header__nav-link" href="services.html">Hizmetler</a>
+              </li>
+              <li>
+                <a class="header__nav-link" href="about.html">Hakkımızda</a>
+              </li>
+              <li>
+                <a class="header__nav-link" href="contact.html">İletişim</a>
+              </li>
+            </ul>
+          </nav>
+
+          <div class="header__cta-group">
+            <div class="header__phone">
+              <span class="header__phone-label">7/24 Destek</span>
+              <span class="header__phone-number">+90 (555) 737 30 45</span>
+            </div>
+            <button class="header__btn" type="button" data-open-modal>
+              Test Sürüşü Rezervasyonu
+            </button>
+          </div>
+
+          <button
+            class="header__burger"
+            type="button"
+            aria-label="Mobil menüyü aç / kapat"
+            aria-expanded="false"
+          >
+            <span class="header__burger-line"></span>
+            <span class="header__burger-line"></span>
+            <span class="header__burger-line"></span>
+          </button>
+        </div>
+
+        <div class="header__nav-mobile" aria-hidden="true">
+          <div class="header__nav-mobile-overlay"></div>
+          <div class="header__nav-mobile-panel">
+            <ul class="header__nav-mobile-list">
+              <li>
+                <a href="/" class="header__nav-mobile-link" data-mobile-link>
+                  <span>01</span>
+                  <strong>Anasayfa</strong>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="cars.html"
+                  class="header__nav-mobile-link"
+                  data-mobile-link
+                >
+                  <span>02</span>
+                  <strong>Araç Filomuz</strong>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="offers.html"
+                  class="header__nav-mobile-link"
+                  data-mobile-link
+                >
+                  <span>03</span>
+                  <strong>Kampanyalar</strong>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="services.html"
+                  class="header__nav-mobile-link"
+                  data-mobile-link
+                >
+                  <span>04</span>
+                  <strong>Satış &amp; Sonrası</strong>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="about.html"
+                  class="header__nav-mobile-link"
+                  data-mobile-link
+                >
+                  <span>05</span>
+                  <strong>Hakkımızda</strong>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="contact.html"
+                  class="header__nav-mobile-link"
+                  data-mobile-link
+                >
+                  <span>06</span>
+                  <strong>İletişim</strong>
+                </a>
+              </li>
+            </ul>
+
+            <div class="header__nav-mobile-footer">
+              <div class="header__nav-mobile-phone">
+                <span>Bize Ulaşın</span>
+                <span>+90 (555) 737 30 45</span>
+              </div>
+              <button class="header__btn" type="button" data-open-modal>
+                Hemen Teklif Al
+              </button>
+              <p class="header__nav-mobile-note">
+                unispherezone ile hayalinizdeki araca daha hızlı ve şeffaf
+                adımlarla ulaşın.
+              </p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="modal__overlay" data-modal-close></div>
+        <div class="modal__dialog">
+          <div class="modal__header">
+            <div>
+              <h2 class="modal__title">Test sürüşü veya teklif isteği</h2>
+              <p class="modal__subtitle">
+                Bilgilerinizi bırakın, danışmanlarımız en kısa sürede sizinle
+                iletişime geçsin.
+              </p>
+            </div>
+            <button
+              class="modal__close"
+              type="button"
+              data-modal-close
+              aria-label="Pencereyi kapat"
+            >
+              &times;
+            </button>
+          </div>
+
+          <form class="modal__form" id="requestForm">
+            <div class="modal__field">
+              <label class="modal__label" for="name">Adınız Soyadınız</label>
+              <input
+                class="modal__input"
+                id="name"
+                name="name"
+                type="text"
+                placeholder="Örnek: Ahmet Yılmaz"
+                required
+              />
+            </div>
+
+            <div class="modal__field">
+              <label class="modal__label" for="phone">Telefon numaranız</label>
+              <input
+                class="modal__input"
+                id="phone"
+                name="phone"
+                type="tel"
+                placeholder="+90"
+                required
+              />
+            </div>
+
+            <div class="modal__field">
+              <label class="modal__label" for="car"
+                >İlgilendiğiniz araç / model</label
+              >
+              <input
+                class="modal__input"
+                id="car"
+                name="car"
+                type="text"
+                placeholder="Örnek: SUV, elektrikli, marka / model"
+              />
+            </div>
+
+            <div class="modal__field">
+              <label class="modal__label" for="message"
+                >Notunuz (isteğe bağlı)</label
+              >
+              <textarea
+                class="modal__textarea"
+                id="message"
+                name="message"
+                placeholder="Tercih ettiğiniz saat, bütçe aralığı vb."
+              ></textarea>
+            </div>
+
+            <div class="modal__footer">
+              <button class="modal__submit" type="submit">Talep Gönder</button>
+              <p class="modal__note">
+                Formu göndererek sizinle telefon veya mesaj yoluyla iletişime
+                geçmemizi kabul etmiş olursunuz.
+              </p>
+            </div>
+          </form>
+        </div>
+      </div>
+      <main class="main" role="main">
+        <section class="terms">
+          <div class="terms-inner container">
+            <div class="terms-text">
+              <h2>Çerezler Nedir?</h2>
+              <p>
+                Çerezler, unispherezone web sitemizi ziyaret ettiğinizde
+                cihazınızda geçici veya kalıcı olarak saklanan küçük veri
+                dosyalarıdır. Bu teknoloji, araçları inceleme, karşılaştırma
+                veya servis hizmetlerine göz atarken deneyiminizin hızlı,
+                güvenli ve kişiselleştirilmiş olmasını sağlar. Çerezleri; site
+                performansını artırmak, tercihlerinizi hatırlamak ve kullanıcı
+                davranışlarını daha iyi anlamak için kullanıyoruz.
+              </p>
+
+              <h2>Hangi Tür Çerezleri Kullanıyoruz?</h2>
+
+              <h3>Gerekli Çerezler</h3>
+              <p>
+                Sitemizin temel teknik işlevlerini yerine getirebilmesi için
+                zorunlu olan çerezlerdir. Bu çerezler olmadan, sayfa gezinmesi,
+                form kullanımı veya güvenli oturum gibi önemli özellikler
+                çalışmaz.
+              </p>
+              <ul>
+                <li>
+                  Oturum çerezleri – sayfalar arasında kesintisiz dolaşım için
+                </li>
+                <li>
+                  Güvenlik çerezleri – dolandırıcılık ve saldırılara karşı
+                  koruma sağlar
+                </li>
+                <li>
+                  Yük dengeleme çerezleri – yoğun trafikte sitenin stabil
+                  kalmasını sağlar
+                </li>
+                <li>
+                  Erişilebilirlik çerezleri – görünüm ve erişim ayarlarınızı
+                  hatırlar
+                </li>
+              </ul>
+
+              <h3>Fonksiyonel Çerezler</h3>
+              <p>
+                unispherezone deneyiminizi kişiselleştirmeyi amaçlayan
+                çerezlerdir. Araç filtreleri, seçtiğiniz dil, görüntü tercihleri
+                gibi ayarların korunmasını sağlar.
+              </p>
+              <ul>
+                <li>
+                  Form verileri – talep veya randevu formlarını daha hızlı
+                  doldurmanız için
+                </li>
+                <li>
+                  Dil seçimi – içeriği tercih ettiğiniz dilde göstermek için
+                </li>
+                <li>
+                  Konum – size en yakın hizmet noktalarını gösterebilmek için
+                </li>
+                <li>
+                  Kullanıcı tercihleri – tema, bildirim, rehber ipuçları gibi
+                  kişisel ayarlar
+                </li>
+              </ul>
+
+              <h3>Analitik Çerezler</h3>
+              <p>
+                Bu çerezler, kullanıcı hareketlerini anonim olarak izleyerek
+                site performansını ölçmemize ve geliştirmemize yardımcı olur.
+                Hangi araçların daha çok incelendiğini anlamak gibi iç görü
+                sağlar.
+              </p>
+              <ul>
+                <li>Sayfa görüntüleme ve ziyaret süreleri</li>
+                <li>En çok ilgi gören araç kategorileri</li>
+                <li>Kullanıcı davranışı ve gezinme akışları</li>
+                <li>Site hızına ve teknik performansa ilişkin ölçümler</li>
+              </ul>
+
+              <h3>Pazarlama Çerezleri (İsteğe Bağlı)</h3>
+              <p>
+                Yalnızca onay verdiğinizde devreye giren bu çerezler, size daha
+                alakalı kampanyalar, kredi fırsatları veya servis duyuruları
+                gösterebilmemizi sağlar.
+              </p>
+              <ul>
+                <li>Reklam çerezleri – hedeflenmiş teklifleri sunmak için</li>
+                <li>
+                  Sosyal medya çerezleri – paylaşım ve giriş kolaylığı sağlar
+                </li>
+                <li>
+                  Kampanya izleme çerezleri – kampanyaların başarımını ölçer
+                </li>
+              </ul>
+
+              <h2>Üçüncü Taraf Çerezleri</h2>
+              <p>
+                unispherezone, analiz, haritalar, ödeme güvenliği ve müşteri
+                etkileşimi gibi amaçlarla güvenilir hizmet sağlayıcıların
+                çerezlerini kullanabilir.
+              </p>
+              <ul>
+                <li>
+                  <strong>Google Analytics:</strong> site trafiği ve kullanım
+                  analizi
+                </li>
+                <li>
+                  <strong>Google Maps:</strong> servis ve teslimat noktalarını
+                  göstermek
+                </li>
+                <li>
+                  <strong>Ödeme altyapıları:</strong> kredi kartı ve ödeme
+                  güvenliği
+                </li>
+                <li>
+                  <strong>Sosyal platformlar:</strong> paylaşım butonları ve
+                  giriş seçenekleri
+                </li>
+              </ul>
+
+              <h2>Çerez Ayarlarını Nasıl Yönetebilirsiniz?</h2>
+
+              <h3>Tarayıcı Üzerinden</h3>
+              <p>
+                Çerezleri dilediğiniz zaman tarayıcınızdan devre dışı
+                bırakabilir, silebilir veya yönetebilirsiniz.
+              </p>
+              <ul>
+                <li><strong>Chrome:</strong> Ayarlar → Gizlilik → Çerezler</li>
+                <li>
+                  <strong>Firefox:</strong> Tercihler → Gizlilik ve Güvenlik
+                </li>
+                <li><strong>Safari:</strong> Tercihler → Gizlilik</li>
+                <li>
+                  <strong>Edge:</strong> Ayarlar → Site izinleri → Çerezler
+                </li>
+              </ul>
+
+              <h3>Çerez Onay Yöneticisi</h3>
+              <p>
+                Sitemizi ilk kez ziyaret ettiğinizde çerez tercihlerinizi
+                belirleyebilir, yalnızca gerekli çerezleri kabul edebilir veya
+                tüm çerezleri onaylayabilirsiniz. Tercihlerinizi sayfanın
+                altındaki bağlantıdan istediğiniz zaman güncelleyebilirsiniz.
+              </p>
+
+              <h2>Çerezleri Devre Dışı Bırakmanın Etkileri</h2>
+              <ul>
+                <li>
+                  <strong>Gerekli çerezler:</strong> Site işlevleri bozulabilir
+                </li>
+                <li>
+                  <strong>Fonksiyonel çerezler:</strong> kişisel ayarlarınız
+                  kaybolur
+                </li>
+                <li>
+                  <strong>Analitik çerezler:</strong> kullanım deneyimi
+                  etkilenmez
+                </li>
+                <li>
+                  <strong>Pazarlama çerezleri:</strong> daha az ilgili teklifler
+                  görürsünüz
+                </li>
+              </ul>
+
+              <h2>Çerez Saklama Süreleri</h2>
+              <ul>
+                <li>
+                  <strong>Oturum çerezleri:</strong> tarayıcı kapanınca silinir
+                </li>
+                <li>
+                  <strong>Kalıcı çerezler:</strong> 30 gün – 2 yıl arasında
+                  saklanabilir
+                </li>
+                <li><strong>Analitik çerezler:</strong> genellikle 26 ay</li>
+              </ul>
+
+              <h2>Mobil Cihazlarda Çerez Kullanımı</h2>
+              <p>
+                Mobil uygulamalarımız benzer teknolojiler kullanarak cihaz
+                bilgisi, performans verileri ve izin verilen durumlarda konum
+                bilgisi toplayabilir. Bu veriler, uygulama performansını ve
+                hizmet kalitesini iyileştirmek amacıyla işlenir.
+              </p>
+
+              <h2>Politika Güncellemeleri</h2>
+              <p>
+                Çerez politikamız; teknolojik yenilikler, yasal düzenlemeler
+                veya sunduğumuz hizmetlerde yapılan değişiklikler doğrultusunda
+                güncellenebilir. En güncel versiyona her zaman bu sayfadan
+                ulaşabilirsiniz.
+              </p>
+
+              <h2>İletişim</h2>
+              <p>
+                Çerezler veya gizlilik uygulamalarımız hakkında sorularınız
+                varsa bize ulaşabilirsiniz:
+              </p>
+              <ul>
+                <li><strong>E-posta:</strong> info@unispherezone.com</li>
+                <li><strong>Telefon:</strong> +90 212 000 00 00</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="footer">
+        <div class="footer__inner">
+          <div class="footer__col footer__col--brand">
+            <a href="/" class="footer__logo">
+              <div class="footer__logo-mark">UZ</div>
+              <div class="footer__logo-text">
+                <span class="footer__logo-name">unispherezone</span>
+                <span class="footer__logo-tagline">Premium Oto Deneyimi</span>
+              </div>
+            </a>
+            <p class="footer__desc">
+              Seçilmiş araçlar, şeffaf fiyatlandırma ve size özel otomobil
+              deneyimi. Test sürüşü ve teklif talepleriniz için her zaman
+              buradayız.
+            </p>
+          </div>
+
+          <div class="footer__col">
+            <h4 class="footer__col-title">Menü</h4>
+            <ul class="footer__nav">
+              <li><a href="/">Anasayfa</a></li>
+              <li><a href="cars.html">Araçlar</a></li>
+              <li><a href="/#features">Avantajlar</a></li>
+              <li><a href="/#howto">Nasıl Çalışır?</a></li>
+              <li><a href="about.html">Hakkımızda</a></li>
+              <li><a href="contact.html">İletişim</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h4 class="footer__col-title">İletişim</h4>
+            <ul class="footer__contacts">
+              <li>
+                <span>Adres</span>
+                <p>İstanbul, Maslak Mah. Modern Plaza No:14</p>
+              </li>
+              <li>
+                <span>Telefon</span>
+                <p><a href="tel:+905557373045">+90 (555) 737 30 45</a></p>
+              </li>
+              <li>
+                <span>E-posta</span>
+                <p>
+                  <a href="mailto:info@unispherezone.com"
+                    >info@unispherezone.com</a
+                  >
+                </p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h4 class="footer__col-title">Bizi Takip Edin</h4>
+            <div class="footer__socials">
+              <a href="https://www.instagram.com/" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect
+                    x="3"
+                    y="3"
+                    width="18"
+                    height="18"
+                    rx="5"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="4"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                  <circle cx="17" cy="7" r="1" fill="currentColor" />
+                </svg>
+              </a>
+              <a href="https://www.facebook.com/" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M14 8h2V4h-2a4 4 0 00-4 4v2H8v4h2v6h4v-6h2.2L17 10h-3V8a1 1 0 011-1z"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+              <a href="https://www.youtube.com/" aria-label="YouTube">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect
+                    x="3"
+                    y="7"
+                    width="18"
+                    height="10"
+                    rx="3"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                  <path d="M11 10v4l4-2-4-2z" fill="currentColor" />
+                </svg>
+              </a>
+            </div>
+
+            <button class="footer__btn" type="button" data-open-modal>
+              Teklif Al
+            </button>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <div class="footer__bottom-inner">
+            <span class="footer__copy">
+              © <span id="footerYear"></span> unispherezone. Tüm hakları
+              saklıdır.
+            </span>
+            <div class="footer__bottom-links">
+              <a href="privacy.html">Gizlilik Politikası</a>
+              <a href="cookies.html">Çerez Politikası</a>
+              <a href="terms.html">Kullanım Şartları</a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script src="js/index.js"></script>
+  </body>
+</html>
